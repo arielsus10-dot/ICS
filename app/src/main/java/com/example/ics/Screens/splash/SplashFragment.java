@@ -13,10 +13,10 @@ import android.view.View;
 import android.view.ViewGroup;
 
 import com.example.ics.R;
+import com.example.ics.Screens.landing.LandingFragment;
+import com.example.ics.core.BaseFragment;
 
-public class SplashFragment extends Fragment {
-
-    private SplashViewModel mViewModel;
+public class SplashFragment extends BaseFragment<SplashViewModel> {
 
     public static SplashFragment newInstance() {
         return new SplashFragment();
@@ -29,10 +29,32 @@ public class SplashFragment extends Fragment {
     }
 
     @Override
-    public void onActivityCreated(@Nullable Bundle savedInstanceState) {
-        super.onActivityCreated(savedInstanceState);
-        mViewModel = new ViewModelProvider(this).get(SplashViewModel.class);
-        // TODO: Use the ViewModel
+    public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
+        super.onViewCreated(view, savedInstanceState);
+        viewModel = getViewModel(SplashViewModel.class);
+
+        this.navigationHost.navigateTo(LandingFragment.newInstance(), false);
+    }
+
+    /**
+     * Returns the title of the fragment.
+     *
+     * @return the title string for the Landing screen.
+     */
+    @NonNull
+    @Override
+    protected String getTitle() {
+        return "";
+    }
+
+    /**
+     * Indicates whether the back button should be shown in the action bar.
+     *
+     * @return true to show the back button, false otherwise.
+     */
+    @Override
+    protected boolean shouldShowBackButton() {
+        return false;
     }
 
 }

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "346356395302",
+    "project_id": "israel-center-sports",
+    "storage_bucket": "israel-center-sports.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:346356395302:android:9adc4f9fe4104477e4e5e7",
+        "android_client_info": {
+          "package_name": "com.example.ics"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4xgBkRqmDbA7Cul4sousC4RJO-60ryVg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

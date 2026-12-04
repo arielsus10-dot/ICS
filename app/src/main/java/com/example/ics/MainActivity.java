@@ -13,6 +13,7 @@ import androidx.core.view.WindowInsetsCompat;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentTransaction;
 
+import com.example.ics.Screens.splash.SplashFragment;
 import com.example.ics.core.NavigationHost;
 
 
@@ -50,7 +51,7 @@ public class MainActivity extends AppCompatActivity implements NavigationHost {
         // If it is not null, Android is recreating the Activity (e.g., after a screen rotation),
         // and the system will automatically restore the previously active fragment.
         if (savedInstanceState == null) {
-            navigateTo(new SplashFragment(), false);
+            navigateTo(SplashFragment.newInstance(), false);
         }
     }
 
