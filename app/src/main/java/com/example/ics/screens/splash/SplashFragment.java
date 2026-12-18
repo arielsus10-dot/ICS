@@ -1,38 +1,36 @@
-package com.example.ics.Screens.home;
-
-import androidx.lifecycle.ViewModelProvider;
+package com.example.ics.screens.splash;
 
 import android.os.Bundle;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
-import androidx.fragment.app.Fragment;
 
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 
 import com.example.ics.R;
-import com.example.ics.Screens.landing.LandingViewModel;
+import com.example.ics.screens.landing.LandingFragment;
 import com.example.ics.core.BaseFragment;
 
-public class HomeFragment extends BaseFragment<HomeViewModel> {
+public class SplashFragment extends BaseFragment<SplashViewModel> {
 
-
-    public static HomeFragment newInstance() {
-        return new HomeFragment();
+    public static SplashFragment newInstance() {
+        return new SplashFragment();
     }
 
     @Override
     public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container,
                              @Nullable Bundle savedInstanceState) {
-        return inflater.inflate(R.layout.fragment_home, container, false);
+        return inflater.inflate(R.layout.fragment_splash, container, false);
     }
 
     @Override
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
-        viewModel = getViewModel(HomeViewModel.class);
+        viewModel = getViewModel(SplashViewModel.class);
+
+        this.navigationHost.navigateTo(LandingFragment.newInstance(), false);
     }
 
     /**
@@ -43,7 +41,7 @@ public class HomeFragment extends BaseFragment<HomeViewModel> {
     @NonNull
     @Override
     protected String getTitle() {
-        return "Home";
+        return "";
     }
 
     /**

@@ -1,6 +1,4 @@
-package com.example.ics.Screens.register;
-
-import androidx.lifecycle.ViewModel;
+package com.example.ics.screens.register;
 
 import com.example.ics.core.BaseViewModel;
 

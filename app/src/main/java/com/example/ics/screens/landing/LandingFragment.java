@@ -1,39 +1,36 @@
-package com.example.ics.Screens.splash;
-
-import androidx.lifecycle.ViewModelProvider;
+package com.example.ics.screens.landing;
 
 import android.os.Bundle;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
-import androidx.fragment.app.Fragment;
 
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 
 import com.example.ics.R;
-import com.example.ics.Screens.landing.LandingFragment;
 import com.example.ics.core.BaseFragment;
 
-public class SplashFragment extends BaseFragment<SplashViewModel> {
+public class LandingFragment extends BaseFragment<LandingViewModel> {
 
-    public static SplashFragment newInstance() {
-        return new SplashFragment();
+
+    public static LandingFragment newInstance() {
+        return new LandingFragment();
     }
 
     @Override
     public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container,
                              @Nullable Bundle savedInstanceState) {
-        return inflater.inflate(R.layout.fragment_splash, container, false);
+        return inflater.inflate(R.layout.fragment_landing, container, false);
     }
 
     @Override
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
-        viewModel = getViewModel(SplashViewModel.class);
+        viewModel = getViewModel(LandingViewModel.class);
 
-        this.navigationHost.navigateTo(LandingFragment.newInstance(), false);
+
     }
 
     /**
@@ -44,7 +41,7 @@ public class SplashFragment extends BaseFragment<SplashViewModel> {
     @NonNull
     @Override
     protected String getTitle() {
-        return "";
+        return "Landing";
     }
 
     /**

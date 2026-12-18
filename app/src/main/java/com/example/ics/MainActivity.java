@@ -13,7 +13,7 @@ import androidx.core.view.WindowInsetsCompat;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentTransaction;
 
-import com.example.ics.Screens.splash.SplashFragment;
+import com.example.ics.screens.splash.SplashFragment;
 import com.example.ics.core.NavigationHost;
 
 

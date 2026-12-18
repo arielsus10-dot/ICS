@@ -1,6 +1,4 @@
-package com.example.ics.Screens.splash;
-
-import androidx.lifecycle.ViewModel;
+package com.example.ics.screens.splash;
 
 import com.example.ics.core.BaseViewModel;
 

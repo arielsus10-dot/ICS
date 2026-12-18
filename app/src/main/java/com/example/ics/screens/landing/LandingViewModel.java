@@ -1,6 +1,4 @@
-package com.example.ics.Screens.landing;
-
-import androidx.lifecycle.ViewModel;
+package com.example.ics.screens.landing;
 
 import com.example.ics.core.BaseViewModel;
 

@@ -1,40 +1,34 @@
-package com.example.ics.Screens.landing;
-
-import androidx.lifecycle.ViewModelProvider;
+package com.example.ics.screens.register;
 
 import android.os.Bundle;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
-import androidx.fragment.app.Fragment;
 
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 
 import com.example.ics.R;
-import com.example.ics.Screens.splash.SplashViewModel;
 import com.example.ics.core.BaseFragment;
 
-public class LandingFragment extends BaseFragment<LandingViewModel> {
+public class RegisterFragment extends BaseFragment<RegisterViewModel> {
 
 
-    public static LandingFragment newInstance() {
-        return new LandingFragment();
+    public static RegisterFragment newInstance() {
+        return new RegisterFragment();
     }
 
     @Override
     public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container,
                              @Nullable Bundle savedInstanceState) {
-        return inflater.inflate(R.layout.fragment_landing, container, false);
+        return inflater.inflate(R.layout.fragment_register, container, false);
     }
 
     @Override
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
-        viewModel = getViewModel(LandingViewModel.class);
-
-
+        viewModel = getViewModel(RegisterViewModel.class);
     }
 
     /**
@@ -45,17 +39,6 @@ public class LandingFragment extends BaseFragment<LandingViewModel> {
     @NonNull
     @Override
     protected String getTitle() {
-        return "Landing";
+        return "Register";
     }
-
-    /**
-     * Indicates whether the back button should be shown in the action bar.
-     *
-     * @return true to show the back button, false otherwise.
-     */
-    @Override
-    protected boolean shouldShowBackButton() {
-        return false;
-    }
-
 }
