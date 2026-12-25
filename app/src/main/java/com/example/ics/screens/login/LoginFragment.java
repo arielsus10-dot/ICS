@@ -12,7 +12,9 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import com.example.ics.R;
 import com.example.ics.core.BaseFragment;
+import com.example.ics.screens.home.HomeFragment;
 import com.example.ics.screens.register.RegisterFragment;
+import com.example.ics.utils.SharedPreferencesUtil;
 import com.example.ics.utils.Validator;
 import androidx.lifecycle.Observer;
 import com.example.ics.models.User;
@@ -80,7 +82,7 @@ public class LoginFragment extends BaseFragment<LoginViewModel> {
                 if (user != null) {
                     Log.d(TAG, "User logged in: " + user.getId());
                     SharedPreferencesUtil.saveUser(requireContext(), user);
-                    navigationHost.navigateTo(MainDashboardFragment.newInstance(), false);
+                    navigationHost.navigateTo(HomeFragment.newInstance(), false);
                 }
             }
         });
@@ -92,7 +94,7 @@ public class LoginFragment extends BaseFragment<LoginViewModel> {
                 Log.e(TAG, message);
                 etPassword.setError(message);
                 etPassword.requestFocus();
-                SharedPreferencesUtil.signOutUser(requireContext());
+//                SharedPreferencesUtil.signOutUser(requireContext());
             }
         });
     }
